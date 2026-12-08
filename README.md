@@ -9,15 +9,18 @@
 - 사이트: https://gitchobo.vercel.app/
 
 ## 실행 및 배포
-HTML·CSS·JavaScript 정적 사이트입니다. 패키지 설치나 빌드 명령이 필요 없습니다.
-Vercel은 Framework Other, 저장소 루트 배포로 설정합니다.
-Netlify는 Build Command를 비우고 Publish Directory를 `.`으로 설정합니다.
+완성된 index.html은 스타일·학습 코드를 포함한 정적 파일입니다. 패키지를 설치하지 않습니다.
+원본 소스를 수정했다면 `node build.cjs`로 index.html을 다시 만듭니다.
+Vercel은 Framework Other, 저장소 루트, Build Command `node build.cjs`로 설정합니다.
+Netlify는 netlify.toml의 빌드 명령과 Publish Directory `.` 설정을 사용합니다.
+별도 메모 앱 예제는 각 폴더의 README처럼 빌드 명령 없이 배포합니다.
 
 ## 구조
 - index.html / styles.css: 홈·학습 화면의 공통 구조와 디자인.
 - lessons.js: 6개 단원 콘텐츠, 서비스별 실습, 퀴즈, 공식 문서 링크.
 - app.js: 라우팅, 모의 체험, 브라우저 진도, 퀴즈, 강사용 화면.
 - index.source.html: 랜딩 원본. 배포 index.html은 스타일·학습 코드를 포함한 단일 HTML입니다.
+- build.cjs: 설치 없이 원본 소스를 단일 HTML로 합치는 도우미.
 - git-guide.html: 기존 Git·GitHub 교육자료와 제작자 카드 원본.
 - vercel-guide.html / netlify-guide.html: 배포 원리를 읽는 연속형 이론 안내서.
 - supabase-guide.html / firebase-guide.html: 데이터 구조·인증·권한 이론 안내서.
