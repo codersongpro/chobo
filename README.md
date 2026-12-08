@@ -1,0 +1,38 @@
+# 초보의 웹앱 교실
+
+비개발자·교사를 위한 Git → 배포 → 데이터베이스 → 로그인 → 권한 → 운영 과정입니다.
+개념, 모의 체험, 실제 구축, 강사용 180분 진행안을 함께 제공합니다.
+
+- 배포 실습: Vercel / Netlify
+- 데이터베이스·인증 실습: Supabase / Firebase
+- 제작: 송동석 (Songpro / Dustin) · https://songpro.app/
+- 사이트: https://gitchobo.vercel.app/
+
+## 실행 및 배포
+HTML·CSS·JavaScript 정적 사이트입니다. 패키지 설치나 빌드 명령이 필요 없습니다.
+Vercel은 Framework Other, 저장소 루트 배포로 설정합니다.
+Netlify는 Build Command를 비우고 Publish Directory를 `.`으로 설정합니다.
+
+## 구조
+- index.html / styles.css: 홈·학습 화면의 공통 구조와 디자인.
+- lessons.js: 6개 단원 콘텐츠, 서비스별 실습, 퀴즈, 공식 문서 링크.
+- app.js: 라우팅, 모의 체험, 브라우저 진도, 퀴즈, 강사용 화면.
+- git-guide.html: 기존 Git·GitHub 교육자료와 제작자 카드 원본.
+- examples/supabase: 자기 계정으로 연결할 Supabase 메모 앱 전체 코드와 SQL.
+- examples/firebase: 자기 계정으로 연결할 Firebase 메모 앱 전체 코드와 Rules.
+
+## 데이터 및 보안
+교육 사이트 자체는 인증 서버나 DB를 사용하지 않습니다.
+체험은 미리 정한 가상 데이터만 메모리에 저장하고 새로고침하면 초기화됩니다.
+학습 진도·퀴즈 답안만 현재 브라우저 localStorage에 기록합니다.
+예제의 연결값은 학습자 자신의 값으로 채워야 합니다. 관리자 비밀키를 넣지 않습니다.
+메모 본문은 브라우저에서 암호화한 뒤 전송하며, 인증 비밀번호는 인증 서비스가 처리합니다.
+실제 데이터 접근 권한은 Supabase RLS 또는 Firestore Security Rules로 제한합니다.
+
+## 검증 범위
+JavaScript 문법, 원본 보존, 내부 파일 링크, 학습 UI, 체험·퀴즈·진도,
+메모 암호화 왕복·오류 암구호·변조·소유자 불일치를 검사합니다.
+Supabase/Firebase 실서비스 계정과 프로젝트는 자동 생성하지 않습니다.
+학습자는 예제 README의 A/B 계정 권한·메일·저장 검사를 자신의 프로젝트에서 수행해야 합니다.
+
+공식 자료 확인일: 2026-12-08. 서비스 UI, SDK, 사용량·요금은 공식 문서를 확인하세요.
