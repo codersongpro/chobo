@@ -17,7 +17,11 @@ Netlify는 Build Command를 비우고 Publish Directory를 `.`으로 설정합�
 - index.html / styles.css: 홈·학습 화면의 공통 구조와 디자인.
 - lessons.js: 6개 단원 콘텐츠, 서비스별 실습, 퀴즈, 공식 문서 링크.
 - app.js: 라우팅, 모의 체험, 브라우저 진도, 퀴즈, 강사용 화면.
+- index.source.html: 랜딩 원본. 배포 index.html은 스타일·학습 코드를 포함한 단일 HTML입니다.
 - git-guide.html: 기존 Git·GitHub 교육자료와 제작자 카드 원본.
+- vercel-guide.html / netlify-guide.html: 배포 원리를 읽는 연속형 이론 안내서.
+- supabase-guide.html / firebase-guide.html: 데이터 구조·인증·권한 이론 안내서.
+- auth-guide.html / security-guide.html / operate-guide.html: 로그인·접근 권한·운영 이론 안내서.
 - examples/supabase: 자기 계정으로 연결할 Supabase 메모 앱 전체 코드와 SQL.
 - examples/firebase: 자기 계정으로 연결할 Firebase 메모 앱 전체 코드와 Rules.
 
@@ -36,3 +40,8 @@ Supabase/Firebase 실서비스 계정과 프로젝트는 자동 생성하지 않
 학습자는 예제 README의 A/B 계정 권한·메일·저장 검사를 자신의 프로젝트에서 수행해야 합니다.
 
 공식 자료 확인일: 2026-12-08. 서비스 UI, SDK, 사용량·요금은 공식 문서를 확인하세요.
+
+## 디자인·문체 기준
+https://github.com/codersongpro/landingpage/blob/main/skills/songpro-landing/SKILL.md 를 적용했습니다.
+Pretendard Variable은 SIL OFL 1.1에 따라 공식 배포 CDN으로 불러오며 출처를 HTML 주석에 기록했습니다.
+상단 메뉴는 이론 안내서 / 실습 과정 / 강사용 안내로 구성합니다.

@@ -15,6 +15,8 @@ function lock() {
   $('save').textContent = '암호화해서 저장';
 }
 function setUser(next, recovery = false) {
+  // 같은 계정의 토큰 갱신만으로 작성 중인 메모를 지우지 않습니다.
+  if (user && next && user.id === next.id && !recovery) return;
   authEpoch++;
   lock(); user = next;
   $('password').value = '';
@@ -82,9 +84,9 @@ $('memo-form').onsubmit=event=>{event.preventDefault();run(async()=>{
   await load();status('암호화한 메모를 저장했습니다.');
 });};
 document.querySelectorAll('button').forEach(b=>b.disabled=true);
+$('provider').textContent=backend.name;
 try {
   await backend.setup();
-  $('provider').textContent=backend.name;
   if(!window.isSecureContext || !crypto.subtle)throw Error('HTTPS가 필요합니다.');
   ready=true;document.querySelectorAll('button').forEach(b=>b.disabled=false);
   backend.watch(setUser);
