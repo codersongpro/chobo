@@ -1,0 +1,26 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // 이메일을 확인한 본인만 자기 경로에 접근합니다. 나머지 경로는 기본 차단입니다.
+    function isOwner(uid) {
+      return request.auth != null
+        && request.auth.uid == uid
+        && request.auth.token.email_verified == true;
+    }
+    function validNote() {
+      let data = request.resource.data;
+      return data.keys().hasAll(['ciphertext','iv','salt','created_at'])
+        && data.keys().hasOnly(['ciphertext','iv','salt','created_at'])
+        && data.ciphertext is string && data.ciphertext.size() >= 24 && data.ciphertext.size() <= 6000
+        && data.iv is string && data.iv.size() == 16
+        && data.salt is string && data.salt.size() == 24
+        && data.created_at is timestamp;
+    }
+    match /users/{uid}/notes/{noteId} {
+      allow read, delete: if isOwner(uid);
+      allow create: if isOwner(uid) && validNote() && request.resource.data.created_at == request.time;
+      allow update: if isOwner(uid) && validNote()
+        && request.resource.data.created_at == resource.data.created_at;
+    }
+  }
+}
