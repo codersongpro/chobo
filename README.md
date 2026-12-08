@@ -11,7 +11,7 @@
 ## 실행 및 배포
 완성된 index.html은 스타일·학습 코드를 포함한 정적 파일입니다. 패키지를 설치하지 않습니다.
 원본 소스를 수정했다면 `node build.cjs`로 index.html을 다시 만듭니다.
-Vercel은 Framework Other, 저장소 루트, Build Command `node build.cjs`로 설정합니다.
+Vercel은 Framework Other로 가져옵니다. vercel.json이 Build Command `node build.cjs`와 Output Directory `.`을 지정합니다.
 Netlify는 netlify.toml의 빌드 명령과 Publish Directory `.` 설정을 사용합니다.
 별도 메모 앱 예제는 각 폴더의 README처럼 빌드 명령 없이 배포합니다.
 
