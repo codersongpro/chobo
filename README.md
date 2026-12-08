@@ -54,3 +54,7 @@ Pretendard Variable은 SIL OFL 1.1에 따라 공식 배포 CDN으로 불러오�
 GitHub 공개 저장소와 복제 메뉴를 직접 캡처했습니다. Vercel·Netlify·Supabase·Firebase 이미지는 각 서비스의 공식 문서·블로그가 제공하는 화면 예시입니다. 출처·확인일·화면 읽는 법은 각 이미지 아래에 표시했습니다. 공식 데모 화면은 이 사이트의 실서비스 연결 상태를 뜻하지 않습니다.
 
 `screenshots.js`에서 이미지 설명과 출처를, `screenshots.css`에서 표시 방법을 수정합니다. `assets/screenshots/`에 원본 이미지를 보관합니다. Git 안내서는 Pretendard로 맞췄으며 원래 퀴즈·복원 체험은 유지했습니다.
+
+실제 화면 자료는 총 16개입니다. 모든 이론 안내서 8편과 실제 구축 단원 6개에 연결했습니다. 주황 테두리는 클릭·입력할 위치, 파랑 테두리는 확인할 내용이며, 번호별 설명을 이미지 아래에서 읽습니다. `screenshot-viewer.html?screen=화면이름`은 번호와 설명을 유지하는 확대 보기입니다. 원본 파일도 별도 링크로 제공합니다.
+
+추가 화면: Supabase·Firebase 메모 예제의 실제 로그인 UI(서버 연결 전 상태), Firebase 이메일 인증 설정, Supabase 정책 편집기, Firebase Rules Playground, Vercel 로그·재배포 창, Netlify 오류 진단·재시도 메뉴. 공식 보안 규칙 화면의 전체 허용 예시를 복사하지 않도록 설명과 경고를 함께 표시합니다. 스크린샷의 버튼은 설명용이고 실제 작업은 해당 서비스에서 진행합니다.
