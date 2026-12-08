@@ -1,0 +1,11 @@
+/* 화면 이미지를 자르지 않고 표시하며, 작은 글씨는 원본 링크에서 확인합니다. */
+.screen-card{margin:26px 0;padding:22px;background:#f8fbfa;border:1px solid #ccddd8;border-radius:12px;break-inside:avoid}
+.screen-card figcaption{margin:0 0 16px}.screen-label{color:#006b60;font-size:12px;font-weight:750;letter-spacing:.02em}
+.screen-card h3{margin:7px 0 0;font-size:20px;line-height:1.45;color:#153b38;letter-spacing:-.4px}
+.screen-image{display:block;border:1px solid #ccddd8;border-radius:8px;overflow:hidden;background:white;line-height:0}
+.screen-image img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}.screen-card .screen-points{padding-left:23px;margin:18px 0 12px}
+.screen-card .screen-points li{font-size:15px;line-height:1.75;color:#153b38;margin:7px 0}.screen-card .screen-note{font-size:14px;line-height:1.8;color:#506b68;margin:14px 0;max-width:none}
+.screen-footer{display:flex;gap:20px;flex-wrap:wrap;font-size:13px;font-weight:650}.screen-footer a{color:#006b60;text-underline-offset:4px}
+.screen-card .screen-credit{font-size:11px;line-height:1.7;color:#506b68;margin:12px 0 0;max-width:none}
+@media(max-width:480px){.screen-card{padding:15px;margin:22px 0}.screen-card h3{font-size:18px}}
+@media print{.screen-card{padding:12px;box-shadow:none}.screen-footer{display:none}}

@@ -48,3 +48,9 @@ Supabase/Firebase 실서비스 계정과 프로젝트는 자동 생성하지 않
 https://github.com/codersongpro/landingpage/blob/main/skills/songpro-landing/SKILL.md 를 적용했습니다.
 Pretendard Variable은 SIL OFL 1.1에 따라 공식 배포 CDN으로 불러오며 출처를 HTML 주석에 기록했습니다.
 상단 메뉴는 이론 안내서 / 실습 과정 / 강사용 안내로 구성합니다.
+
+## 실제 화면 자료
+
+GitHub 공개 저장소와 복제 메뉴를 직접 캡처했습니다. Vercel·Netlify·Supabase·Firebase 이미지는 각 서비스의 공식 문서·블로그가 제공하는 화면 예시입니다. 출처·확인일·화면 읽는 법은 각 이미지 아래에 표시했습니다. 공식 데모 화면은 이 사이트의 실서비스 연결 상태를 뜻하지 않습니다.
+
+`screenshots.js`에서 이미지 설명과 출처를, `screenshots.css`에서 표시 방법을 수정합니다. `assets/screenshots/`에 원본 이미지를 보관합니다. Git 안내서는 Pretendard로 맞췄으며 원래 퀴즈·복원 체험은 유지했습니다.
